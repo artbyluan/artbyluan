@@ -1,58 +1,55 @@
 # Luan Rodrigues
 
-**Senior Frontend Engineer @ Grupo IOB | React | TypeScript | Java | E2E Testing | Application Security**
+**Senior Frontend Engineer at Grupo IOB**
 
-I'm a software developer from Brazil. I work with business applications, frontend and backend development, automated testing and application security.
+I'm a software developer from Brazil. My professional experience includes frontend development with React and TypeScript, backend development with Java, automated testing and application security.
 
-I also build AI agents to improve development workflows and use Spec-Driven Development (SDD) to define requirements and guide implementation.
+Most of my work involves maintaining business applications and implementing features that depend on tax and accounting rules. I also work with AI agents and Spec-Driven Development (SDD) to define requirements and guide software implementation.
+
+[LinkedIn](https://www.linkedin.com/in/luan-dos-santos-rodrigues-776440447/) · [Personal blog](https://blog.luanrodrigues.xyz/)
 
 ## Professional experience
 
 ### Grupo IOB — Senior Frontend Developer
-**Aug 2024 – Present**
+Aug 2024 – Present · Full-time · Remote
 
-I work on IOB Online, a platform for tax and accounting professionals.
+I work on [IOB Online](https://iob.com.br/iob-online/), developing and maintaining applications for tax and accounting professionals.
 
-- Frontend development with React and TypeScript.
-- Backend development with Java and Spring Boot.
-- Automated end-to-end testing.
-- Application security with Aikido Security.
-- AI agents and Spec-Driven Development.
-- Development workflows with Azure DevOps.
-- Implementation and maintenance of tax business rules.
+- Build and maintain frontend features with React and TypeScript.
+- Develop backend features with Java and Spring Boot.
+- Write automated end-to-end tests and maintain existing application features.
+- Investigate and fix security issues identified by Aikido Security.
+- Build AI agents for development workflows and use SDD to guide implementation.
+- Work with Azure DevOps and maintain tax business rules.
 
-### Grupo Taking — Software Developer | Java, React
-**Oct 2022 – Aug 2024**
+### Grupo Taking — Software Developer
+Oct 2022 – Aug 2024 · Contract · Remote
 
-Worked on IOB Online, developing and maintaining frontend and backend features for tax and accounting applications.
+Worked on IOB Online with React and Java. My work included application features, tax business rules, bug fixes and maintenance.
 
 ### Sigma S/A — Java Developer
-**Oct 2022 – Oct 2023**
+Oct 2022 – Oct 2023 · Full-time · Remote
 
-Worked on backend APIs for the mobile application of the São Paulo State Court of Accounts (TCESP), including integration with backend services.
+Worked on backend APIs for the mobile application of the São Paulo State Court of Accounts ([TCESP](https://www.tce.sp.gov.br/)). I developed and maintained APIs and worked on the integration between the mobile application and backend services.
+
+## Technologies and areas of interest
+
+- **Frontend:** React, TypeScript, JavaScript.
+- **Backend:** Java, Spring Boot, REST APIs, SQL.
+- **Software quality:** end-to-end testing, test automation, application security, Aikido Security.
+- **Development workflows:** Git, Azure DevOps, AI-assisted development, Spec-Driven Development.
+
+I'm currently studying frontend architecture, application security and test automation in more depth.
 
 ## Education
 
 **Technology Degree in Systems Analysis and Development**  
 UNIESP Centro Universitário · 2023–2024
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Outside work
 
-**Outside work**
+I like drawing, studying mathematics and making games. I spend part of my free time exploring C++20, SDL3, computer graphics and computational geometry. I share my personal projects and study notes on [From code to pixels](https://blog.luanrodrigues.xyz/).
 
-I enjoy drawing, mathematics, game development and computer graphics.
-
-[From code to pixels](https://blog.luanrodrigues.xyz/)
-
-</td>
-<td width="50%" valign="top">
-
-**Contact**
+### Contact
 
 [LinkedIn](https://www.linkedin.com/in/luan-dos-santos-rodrigues-776440447/) · [Email](mailto:luansantos.dev@gmail.com) · [Instagram](https://instagram.com/artbyluan)
-
-</td>
-</tr>
-</table>
