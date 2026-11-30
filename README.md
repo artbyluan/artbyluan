@@ -36,10 +36,23 @@ Worked on backend APIs for the mobile application of the São Paulo State Court 
 **Technology Degree in Systems Analysis and Development**  
 UNIESP Centro Universitário · 2023–2024
 
-### Outside work
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I enjoy drawing, mathematics, game development and computer graphics. I share my personal projects and study notes on [From code to pixels](https://blog.luanrodrigues.xyz/).
+**Outside work**
 
-## Contact
+I enjoy drawing, mathematics, game development and computer graphics.
+
+[From code to pixels](https://blog.luanrodrigues.xyz/)
+
+</td>
+<td width="50%" valign="top">
+
+**Contact**
 
 [LinkedIn](https://www.linkedin.com/in/luan-dos-santos-rodrigues-776440447/) · [Email](mailto:luansantos.dev@gmail.com) · [Instagram](https://instagram.com/artbyluan)
+
+</td>
+</tr>
+</table>
