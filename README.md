@@ -36,25 +36,9 @@ Worked on backend APIs for the mobile application of the São Paulo State Court 
 **Technology Degree in Systems Analysis and Development**  
 UNIESP Centro Universitário · 2023–2024
 
-## Personal projects
+### Outside work
 
-Outside work, I like drawing, studying mathematics and making games. I study C++20, SDL3, computer graphics, computational geometry and WebAssembly through my own projects.
-
-### Tessora
-
-[<img src="assets/tessora-wordmark.png" alt="Tessora" width="320">](https://luanrodrigues.itch.io/tessora)
-
-A geometric puzzle game where you cut, rotate and rearrange shapes to build new ones. I develop it with TypeScript, React and PixiJS. The geometry behind the puzzles is a big part of what makes this project interesting to me.
-
-The game is available as a free browser beta.
-
-[Play Tessora](https://luanrodrigues.itch.io/tessora) · [About the project](https://blog.luanrodrigues.xyz/projects/tessora/)
-
-### From code to pixels
-
-My personal blog, where I share projects, study notes and experiments about programming, games, computer graphics, mathematics and illustration.
-
-[Read my blog](https://blog.luanrodrigues.xyz/)
+I enjoy drawing, mathematics, game development and computer graphics. I share my personal projects and study notes on [From code to pixels](https://blog.luanrodrigues.xyz/).
 
 ## Contact
 
