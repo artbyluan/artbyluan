@@ -1,67 +1,61 @@
 # Luan Rodrigues
 
-**Java Backend Developer | Spring Boot | Microservices | Kafka | SQL | AWS | Spec-Driven Development**
+**Senior Frontend Engineer @ Grupo IOB | React | TypeScript | Java | E2E Testing | Application Security**
 
-I'm a software developer with professional experience at CI&T, Grupo Taking and Sigma, working on insurance, tax and government systems.
+I'm a software developer from Brazil. I work with business applications, frontend and backend development, automated testing and application security.
 
-My current focus is Java backend development, REST APIs, databases and distributed systems. I'm also interested in software architecture, application security and Spec-Driven Development (SDD).
+I also build AI agents to improve development workflows and use Spec-Driven Development (SDD) to define requirements and guide implementation.
 
 ## Professional experience
 
-### CI&T — Software Developer | Java, Spring Boot
-**Aug 2024 – Aug 2026 · Full-time**
+### Grupo IOB — Senior Frontend Developer
+**Aug 2024 – Present**
 
-Worked on Porto Seguro's Corretor Online platform as part of the authentication team, contributing to software development and maintenance.
+I work on IOB Online, a platform for tax and accounting professionals.
 
-[Project: Porto Seguro — Corretor Online](https://corretor.portoseguro.com.br/corretoronline/)
+- Frontend development with React and TypeScript.
+- Backend development with Java and Spring Boot.
+- Automated end-to-end testing.
+- Application security with Aikido Security.
+- AI agents and Spec-Driven Development.
+- Development workflows with Azure DevOps.
+- Implementation and maintenance of tax business rules.
 
-### Grupo Taking — Software Developer | Java, Spring Boot
-**Oct 2022 – Aug 2024 · Contract**
+### Grupo Taking — Software Developer | Java, React
+**Oct 2022 – Aug 2024**
 
-Worked on IOB Online, a platform for tax and accounting professionals.
-
-- Developed tools for Simples Nacional, NCM tax queries and tax simulations.
-- Developed and maintained backend REST APIs and tax business rules.
-- Improved application security metrics using Aikido Security.
-
-[Project: IOB Online](https://iob.com.br/iob-online/)
+Worked on IOB Online, developing and maintaining frontend and backend features for tax and accounting applications.
 
 ### Sigma S/A — Java Developer
-**Oct 2022 – Oct 2023 · Full-time**
+**Oct 2022 – Oct 2023**
 
-Worked on backend API development for the mobile application of the São Paulo State Court of Accounts (TCESP).
-
-- Developed and maintained backend APIs.
-- Worked on integration between the mobile application and backend services.
-
-[Client: TCESP](https://www.tce.sp.gov.br/)
-
-## Technical focus
-
-| Area | Technologies and topics |
-| --- | --- |
-| Backend | Java 17/21, Spring Boot, REST APIs, Spring Data JPA, Hibernate |
-| Databases | SQL, PostgreSQL |
-| Distributed systems | Microservices, Apache Kafka, event-driven architecture |
-| Cloud and infrastructure | Docker, AWS, Kubernetes, CI/CD |
-| Testing and security | JUnit, Mockito, application security, Aikido Security |
-| Software engineering | System Design, concurrency, software architecture, Spec-Driven Development |
-
-These are my current technical interests and areas of study, as well as technologies from my professional background.
+Worked on backend APIs for the mobile application of the São Paulo State Court of Accounts (TCESP), including integration with backend services.
 
 ## Education
 
 **Technology Degree in Systems Analysis and Development**  
-UNIESP Centro Universitário — 2024
+UNIESP Centro Universitário · 2023–2024
 
 ## Personal projects
 
-Outside work, I build independent software and games with C++ and study computer graphics and illustration.
+Outside work, I like drawing, studying mathematics and making games. I study C++20, SDL3, computer graphics, computational geometry and WebAssembly through my own projects.
 
-[Website](https://luanrodrigues.xyz) · [Instagram](https://instagram.com/artbyluan) · [TikTok](https://www.tiktok.com/@artbyluan)
+### Tessora
+
+[<img src="assets/tessora-wordmark.png" alt="Tessora" width="320">](https://luanrodrigues.itch.io/tessora)
+
+A geometric puzzle game where you cut, rotate and rearrange shapes to build new ones. I develop it with TypeScript, React and PixiJS. The geometry behind the puzzles is a big part of what makes this project interesting to me.
+
+The game is available as a free browser beta.
+
+[Play Tessora](https://luanrodrigues.itch.io/tessora) · [About the project](https://blog.luanrodrigues.xyz/projects/tessora/)
+
+### From code to pixels
+
+My personal blog, where I share projects, study notes and experiments about programming, games, computer graphics, mathematics and illustration.
+
+[Read my blog](https://blog.luanrodrigues.xyz/)
 
 ## Contact
 
-Open to Java Backend Developer opportunities in Brazil (remote).
-
-[LinkedIn](https://www.linkedin.com/in/luan-dos-santos-rodrigues-776440447/) · [Email](mailto:luansantos.dev@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/luan-dos-santos-rodrigues-776440447/) · [Email](mailto:luansantos.dev@gmail.com) · [Instagram](https://instagram.com/artbyluan)
