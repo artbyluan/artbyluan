@@ -50,6 +50,8 @@ UNIESP Centro Universitário · 2023–2024
 
 I like drawing, studying mathematics and making games. I spend part of my free time exploring C++20, SDL3, computer graphics and computational geometry. I share my personal projects and study notes on [From code to pixels](https://blog.luanrodrigues.xyz/).
 
+**Personal project — Tessora:** A geometric puzzle game where you cut, rotate and rearrange shapes. Built with TypeScript, React and PixiJS. [Play the free beta on itch.io](https://luanrodrigues.itch.io/tessora).
+
 ### Contact
 
 [LinkedIn](https://www.linkedin.com/in/luan-dos-santos-rodrigues-776440447/) · [Email](mailto:luansantos.dev@gmail.com) · [Instagram](https://instagram.com/artbyluan)
