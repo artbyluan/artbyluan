@@ -6,7 +6,7 @@ I'm a software developer from Brazil. My professional experience includes fronte
 
 Most of my work involves maintaining business applications and implementing features that depend on tax and accounting rules. I also work with AI agents and Spec-Driven Development (SDD) to define requirements and guide software implementation.
 
-[LinkedIn](https://www.linkedin.com/in/luan-dos-santos-rodrigues-776440447/) · [Personal blog](https://blog.luanrodrigues.xyz/)
+[LinkedIn](https://www.linkedin.com/in/artbyluan/) · [Personal blog](https://blog.luanrodrigues.xyz/)
 
 ## Professional experience
 
@@ -54,4 +54,4 @@ I like drawing, studying mathematics and making games. I spend part of my free t
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/luan-dos-santos-rodrigues-776440447/) · [Email](mailto:luansantos.dev@gmail.com) · [Instagram](https://instagram.com/artbyluan)
+[LinkedIn](https://www.linkedin.com/in/artbyluan/) · [Email](mailto:luansantos.dev@gmail.com) · [Instagram](https://instagram.com/artbyluan)
